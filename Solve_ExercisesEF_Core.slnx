@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SalesDatabase/SalesDatabase.csproj" />
+  <Project Path="Student_System/Student_System.csproj" />
+</Solution>
